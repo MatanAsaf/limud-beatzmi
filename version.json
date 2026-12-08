@@ -1,12 +1,16 @@
 {
- "versionCode": 2,
- "versionName": "1.1",
- "apkUrl": "https://github.com/MatanAsaf/limud-beatzmi/releases/latest/download/LimudBeatzmi-1.1.apk",
- "notes": "מה חדש בגרסה 1.1:\n• נוסף מקצוע חשבון: 80 שיעורים מגן חובה ועד כיתה ט' (לפי תוכנית הלימודים)\n• באזור ההורים: אפשר לדלג על כיתה שלמה (דוח התקדמות ← דלג על הכול)",
+ "versionCode": 3,
+ "versionName": "1.2",
+ "apkUrl": "https://github.com/MatanAsaf/limud-beatzmi/releases/latest/download/LimudBeatzmi-1.2.apk",
+ "notes": "מה חדש בגרסה 1.2:\n• נוסף מקצוע אנגלית: 80 שיעורים מטרום חובה ועד כיתה ט' (לפי תוכנית הלימודים)\n• קול באנגלית: מילים ומשפטים באנגלית מוקראים בקול אנגלי\n• תיקון: ההקלטות והמשובים במבחן לא נקטעים יותר - עוברים לשאלה הבאה רק אחרי שהצליל הסתיים",
  "contentVersion": 1,
  "contentNotes": "",
  "content_f2": {
   "version": 2,
   "notes": "נוסף מקצוע חשבון: 80 שיעורים מגן חובה ועד כיתה ט'."
+ },
+ "content_f3": {
+  "version": 3,
+  "notes": "נוסף מקצוע אנגלית: 80 שיעורים מטרום חובה ועד כיתה ט'."
  }
 }
