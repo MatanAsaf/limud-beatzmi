@@ -1,8 +1,12 @@
 {
- "versionCode": 1,
- "versionName": "1.0",
- "apkUrl": "https://github.com/MatanAsaf/limud-beatzmi/releases/latest/download/LimudBeatzmi-1.0.apk",
- "notes": "גרסה ראשונה: מסלול \"לומדים לקרוא\" - אותיות, ניקוד וקריאת מילים.",
+ "versionCode": 2,
+ "versionName": "1.1",
+ "apkUrl": "https://github.com/MatanAsaf/limud-beatzmi/releases/latest/download/LimudBeatzmi-1.1.apk",
+ "notes": "מה חדש בגרסה 1.1:\n• נוסף מקצוע חשבון: 80 שיעורים מגן חובה ועד כיתה ט' (לפי תוכנית הלימודים)\n• באזור ההורים: אפשר לדלג על כיתה שלמה (דוח התקדמות ← דלג על הכול)",
  "contentVersion": 1,
- "contentNotes": ""
+ "contentNotes": "",
+ "content_f2": {
+  "version": 2,
+  "notes": "נוסף מקצוע חשבון: 80 שיעורים מגן חובה ועד כיתה ט'."
+ }
 }
